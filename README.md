@@ -2,6 +2,28 @@
 
 A sophisticated appointment scheduling system that uses advanced optimization algorithms to efficiently allocate resources and schedule appointments while minimizing conflicts and maximizing utilization.
 
+![Java](https://img.shields.io/badge/Java-17-ED8B00?logo=openjdk&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-GUI-5382A1?logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit-5-25A162?logo=junit5&logoColor=white)
+
+![Optimization results tab comparing the CSP, GA and SA algorithms on time, iterations, efficiency, cost and conflicts](docs/screenshots/optimization-results.png)
+
+## Screenshots
+
+![Appointments tab with six sample appointments](docs/screenshots/appointments-tab.png)
+
+The Appointments tab with the built-in sample data. The toolbar runs the optimization with the selected algorithms or adds appointments and resources.
+
+![Resources tab listing rooms and staff with capabilities and hourly cost](docs/screenshots/resources-tab.png)
+
+The Resources tab: rooms and staff with their capabilities, hourly cost and availability.
+
+![Best Schedule tab with the schedule chosen by the optimizer](docs/screenshots/best-schedule.png)
+
+The Best Schedule tab shows the winning schedule with start and end times, cost, efficiency score and every assigned appointment. The hero image above is the Optimization Results tab after pressing Run Optimization.
+
 ## 🎯 Project Overview
 
 This project implements a business-critical appointment scheduling system using three distinct optimization algorithms:
